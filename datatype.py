@@ -89,3 +89,17 @@ print(f"Value: {mem_view} | Type: {type(mem_view)}")
 # NoneType: Represents the absence of a value or a null value
 empty_value = None
 print(f"Value: {empty_value} | Type: {type(empty_value)}")
+
+
+print("-----------------------")
+name = "hemant suthar"
+age = 21
+height = 5.5
+student = True
+no = None
+
+print("Name : ", name)
+print("Age : ", age)
+print("Height : ", height)
+print("Student : ", student)
+print("Any vlaue :", no)
