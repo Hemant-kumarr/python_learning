@@ -53,4 +53,36 @@ print('cat'[0:3])
 print('cat'[-1])
 print('cat'[-3:-1])
 
-print('hello'[0:4:1])
+print('hello'[0:4:2])  # skip every second charcter
+
+
+# cleaning
+
+name = "    Hemant     "
+name = name.strip()
+# name = name.lstrip()
+# name = name.rstrip()
+name = "#####Hemant#####"
+name = name.strip("#")
+print(name)
+
+search = " Email ".lower().strip()
+data = "email  ".lower().strip()
+print(search == data)
+
+data = "968-Maria, ( D@t@ Engineer );; 27y  "
+
+cleaned = data.replace("968-", "").replace("(", "").replace(")", "")
+print(cleaned)
+
+cleaned = cleaned.replace(",", " ").replace(";", " ")
+cleaned = cleaned.replace("@", "a").replace("y", "").strip()
+print(cleaned)
+
+parts = cleaned.split()
+print(cleaned)
+
+name = parts[0].lower()
+role = " ".join(parts[1:3]).lower()
+age = parts[3]
+print(f"name : {name} | role : {role} | age : {age}")
